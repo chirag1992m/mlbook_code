@@ -1,0 +1,14 @@
+[project]
+name = "chapter-1"
+version = "0.1.0"
+description = "Chapter "
+readme = "README.md"
+authors = [
+    { name = "Chirag Maheshwari", email = "chirag1992m.cc@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[build-system]
+requires = ["uv_build>=0.9.2,<0.10.0"]
+build-backend = "uv_build"
